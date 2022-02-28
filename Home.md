@@ -1,4 +1,4 @@
-Welcome to the Volograms Unity_plugin Wiki!
+Welcome to the Volograms Unity Plugin Wiki!
 
 User Guides 
 
